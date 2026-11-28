@@ -1,0 +1,6 @@
+{
+  "name": "Noor Quran",
+  "description": "Read the Holy Quran with Arabic, Hindi, and English translations, verse-by-verse audio recitation, multilingual keyword search, and location-based Namaz prayer times.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
